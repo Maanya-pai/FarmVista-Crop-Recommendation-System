@@ -1,0 +1,63 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.env.*
+!.env.example
+
+.DS_Store
+Thumbs.db
+
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs
+*.log
+
+# Generated PDF reports
+reports/*.pdf
+
+# Runtime community records
+data/community_crop_data.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# Generated reports
+reports/*.pdf
+
+# Community records and backups
+data/community_crop_data.csv
+data/community_crop_data_backup.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
